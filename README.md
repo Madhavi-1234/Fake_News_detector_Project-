@@ -1,4 +1,4 @@
-*Fake News Detector
+
 
 A machine-learning and deep-learning project that analyses a news article and predicts whether its writing resembles REAL or FAKE news based on patterns learned from the WELFake dataset.
 Important: This is a text-classification research demo, not a fact-checking tool. A prediction or confidence score does not establish whether a news story is true.
